@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hm10300221 | Webクリエイター</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  </head>
+  <body>
+
+    <!-- ナビゲーション -->
+    <nav class="navbar">
+      <div class="nav-logo">hanaka</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-sub">Web Creator</p>
+        <h1 class="hero-title">hanaka</h1>
+        <p class="hero-desc">シンプルで使いやすい、伝わるWebサイトを作ります。<br>LP制作・Webツール開発承ります。</p>
+        <a href="#works" class="hero-btn">実績を見る</a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-circle"></div>
+        <div class="hero-circle2"></div>
+      </div>
+    </section>
+
+    <!-- Aboutセクション -->
+    <section class="about" id="about">
+      <div class="section-inner">
+        <p class="section-label">About</p>
+        <h2 class="section-title">はじめまして</h2>
+        <div class="about-layout">
+          <div class="about-text-wrap">
+            <p class="about-text">福岡県在住のWebクリエイターです。HTML・CSS・JavaScriptを使ったLP制作やWebツール開発を行っています。</p>
+            <p class="about-text">「シンプルで伝わるデザイン」をモットーに、お客様のビジネスをWebで表現するお手伝いをしています。お気軽にご相談ください！</p>
+            <div class="about-info">
+              <div class="about-info-row">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>福岡県在住</span>
+              </div>
+              <div class="about-info-row">
+                <i class="fa-solid fa-laptop-code"></i>
+                <span>LP制作・Webツール開発</span>
+              </div>
+              <div class="about-info-row">
+                <i class="fa-solid fa-clock"></i>
+                <span>納期：2〜3週間〜</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-img-wrap">
+            <div class="about-placeholder">
+              <i class="fa-solid fa-user"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Worksセクション -->
+    <section class="works" id="works">
+      <div class="section-inner">
+        <p class="section-label">Works</p>
+        <h2 class="section-title">制作実績</h2>
+        <div class="works-grid">
+          <div class="work-card">
+            <div class="work-img">
+              <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80" alt="カフェLP" />
+              <div class="work-overlay">
+                <a href="https://hm10300221.github.io/cafe-lp/" target="_blank" class="work-link">見てみる <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">LP制作</span>
+              <h3>Café Rosette</h3>
+              <p>レトロカフェのランディングページ。予約フォーム・Googleマップ埋め込み対応。</p>
+            </div>
+          </div>
+          <div class="work-card">
+            <div class="work-img">
+              <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80" alt="ToDoリスト" />
+              <div class="work-overlay">
+                <a href="https://hm10300221.github.io/todo-list/" target="_blank" class="work-link">見てみる <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">Webツール</span>
+              <h3>ToDoリスト</h3>
+              <p>タブでジャンル分けができるタスク管理ツール。タブの追加・削除にも対応。</p>
+            </div>
+          </div>
+          <div class="work-card">
+            <div class="work-img">
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&q=80" alt="ポモドーロタイマー" />
+              <div class="work-overlay">
+                <a href="https://hm10300221.github.io/pomodoro-timer/" target="_blank" class="work-link">見てみる <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="work-info">
+              <span class="work-tag">Webツール</span>
+              <h3>ポモドーロタイマー</h3>
+              <p>作業・休憩モードを切り替えられるタイマー。セッション数のカウント機能付き。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skillsセクション -->
+    <section class="skills" id="skills">
+      <div class="section-inner">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">できること</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+            <p>セマンティックなマークアップ</p>
+          </div>
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>レスポンシブ対応・アニメーション</p>
+          </div>
+          <div class="skill-card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>インタラクティブな動きの実装</p>
+          </div>
+          <div class="skill-card">
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+            <p>バージョン管理・ページ公開</p>
+          </div>
+          <div class="skill-card">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h3>Canva</h3>
+            <p>ロゴ・バナーデザイン</p>
+          </div>
+          <div class="skill-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>レスポンシブ</h3>
+            <p>スマホ対応デザイン</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section class="contact" id="contact">
+      <div class="section-inner">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="contact-desc">LP制作・Webツール開発のご依頼・ご相談はこちらからお気軽にどうぞ！</p>
+        <div class="form-wrap">
+          <div class="form-group">
+            <label>お名前 <span class="required">必須</span></label>
+            <input type="text" id="name" placeholder="山田 花子" />
+          </div>
+          <div class="form-group">
+            <label>メールアドレス <span class="required">必須</span></label>
+            <input type="email" id="email" placeholder="example@email.com" />
+          </div>
+          <div class="form-group">
+            <label>ご依頼内容 <span class="required">必須</span></label>
+            <select id="type">
+              <option value="">選択してください</option>
+              <option value="lp">LP制作</option>
+              <option value="tool">Webツール開発</option>
+              <option value="other">その他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>ご予算</label>
+            <select id="budget">
+              <option value="">選択してください</option>
+              <option value="5000">〜5,000円</option>
+              <option value="10000">5,000円〜10,000円</option>
+              <option value="30000">10,000円〜30,000円</option>
+              <option value="more">30,000円以上</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>メッセージ</label>
+            <textarea id="message" placeholder="ご要望やご質問などお気軽にどうぞ"></textarea>
+          </div>
+          <button class="submit-btn" id="submitBtn">送信する</button>
+          <p class="form-note" id="formNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <p>© 2024 hanaka. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
